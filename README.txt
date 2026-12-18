@@ -22,7 +22,7 @@ The access key routes submissions to the email address registered in Web3Forms:
 Dfebles@RespectInnovations.com
 
 Public contact information:
-Phone: 720-360-1070
+Phone: 720-306-1070
 Email: Info@RespectInnovations.com
 
 IMPORTANT DEPLOYMENT STEP:
